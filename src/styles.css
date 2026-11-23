@@ -34,6 +34,7 @@ button{font:inherit;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowe
 .login-hero h1{font-size:38px;max-width:420px}.login-hero p{max-width:360px;opacity:.9}
 .login-panel{background:#fff;display:grid;place-items:center;padding:30px}.login-box{width:100%;max-width:380px}
 .buap{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--azul);margin-bottom:26px}.shield{font-size:30px;border:2px solid var(--azul);border-radius:50%;width:48px;height:48px;display:grid;place-items:center}
+.shield-logo{width:52px;height:auto;flex-shrink:0}
 /* Cartelera */
 .hero{background:var(--azul);color:#fff;padding:28px 0 36px}.hero h1{max-width:420px}
 .search{display:flex;background:#fff;border-radius:12px;padding:6px;max-width:460px;margin-top:16px}

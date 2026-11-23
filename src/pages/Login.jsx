@@ -12,7 +12,7 @@ export default function Login({ onEntrar }) {
       </section>
       <section className="login-panel">
         <div className="login-box">
-          <div className="buap"><span className="shield">⛨</span><div><strong>BUAP</strong><br />Benemérita Universidad<br />Autónoma de Puebla</div></div>
+          <div className="buap"><img src="/BUAP-Logo.svg"alt="Escudo BUAP" className="shield-logo"/><div><strong>BUAP</strong><br />Benemérita Universidad<br />Autónoma de Puebla</div></div>
           <small className="eyebrow">ACCESO INSTITUCIONAL</small>
           <h2>Bienvenido a EVENTIA</h2>
           <p className="muted">Selecciona tu tipo de acceso para continuar de forma segura a la plataforma de eventos universitarios.</p>
