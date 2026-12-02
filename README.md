@@ -22,12 +22,12 @@ Prototipo funcional de alta fidelidad (Frontend SPA) desarrollado para la asigna
 
 ---
 
-## 👥 Equipo 03 — Organización y Roles
+## 👤 Autoría y Roles del Proyecto
+*Nota: Aunque el repositorio conserva el identificador original `Equipo03_EVENTIA_Practica3`, la continuación, desarrollo y entrega actual de la Práctica 3 se realizan de forma individual.*
+
 | Integrante | Rol Principal | Responsabilidades en esta Iteración |
 | :--- | :--- | :--- |
-| **Cristian Romero** | Líder Técnico / Arquitecto Frontend | Configuración del entorno Vite/React, estructura del repositorio, control de versiones e integración. |
-| **Mariel Gutiérrez** | Analista de Requisitos / UI | Trazabilidad con SRS v1.0, validación de textos y flujos de Cartelera y Detalle/Inscripción. |
-| **Maricruz Méndez** | Desarrolladora Frontend / QA | Validación de vistas de usuario/organizador, pruebas funcionales y documentación de evidencias. |
+| **Cristian Romero Román** (`@Cristian-RR`) | Autor Único / Desarrollador Full-Stack Frontend | Configuración del entorno Vite/React, arquitectura de componentes, control de versiones en GitHub, trazabilidad con SRS v1.0, diseño UI, pruebas funcionales, despliegue y documentación integral. |
 
 ---
 
