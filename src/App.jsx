@@ -6,6 +6,7 @@ import Cartelera from './pages/Cartelera.jsx';
 import Detalle from './pages/Detalle.jsx';
 import MisEventos from './pages/MisEventos.jsx';
 import Dashboard from './pages/Dashboard.jsx';
+import { cancelarRegistro } from './domain/registros.js';
 
 export default function App() {
   const [pantalla, setPantalla] = useState('login');
@@ -34,12 +35,13 @@ export default function App() {
     return { ok: true };
   };
 
-  // Funcionalidad 3: cancelación y liberación de cupo
+  // Funcionalidad 3: cancelación y liberación de cupo (la regla vive en src/domain/registros.js)
   const cancelar = (id) => {
-    if (registros[id] !== 'Próximo') return;
-    ajustarInscritos(id, -1);
-    setRegistros((r) => ({ ...r, [id]: 'Cancelado' }));
-    setFlash('Tu registro fue cancelado y el cupo quedó liberado');
+    const r = cancelarRegistro(eventos, registros, id);
+    if (!r.ok) return;
+    setEventos(r.eventos);
+    setRegistros(r.registros);
+    setFlash(r.mensaje);
   };
 
   if (pantalla === 'login') return <Login onEntrar={entrar} />;

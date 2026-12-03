@@ -64,3 +64,8 @@ button{font:inherit;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowe
 table{width:100%;border-collapse:collapse;font-size:13px}th{background:var(--gris);text-align:left;font-size:10px;color:var(--muted);padding:12px 20px;letter-spacing:.5px}td{padding:13px 20px;border-top:1px solid var(--borde)}
 .ok-text{color:var(--verde);font-weight:700}.draft-text{color:#b7791f;font-weight:700}
 @media(max-width:760px){.login{grid-template-columns:1fr}.login-hero{display:none}.detail-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.sidebar{width:150px}.history{flex-direction:column;align-items:stretch}.thumb{width:100%}}
+
+/* P4: diálogo de confirmación */
+.modal-fondo{position:fixed;inset:0;background:rgba(0,30,50,.45);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.modal{max-width:440px;width:100%;padding:24px}
+.modal h3{margin:0 0 8px}.modal-acciones{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
