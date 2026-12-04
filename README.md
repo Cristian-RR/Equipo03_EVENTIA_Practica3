@@ -14,21 +14,18 @@ Prototipo funcional de alta fidelidad (Frontend SPA) desarrollado para la asigna
 5. **Panel de Organizador (`Dashboard.jsx`):** Gestión y métricas de eventos publicados.
 
 ---
-
 ## 🏗️ Arquitectura y Metodología
 * **Proceso de Desarrollo:** Rational Unified Process (**RUP**) con enfoque iterativo e incremental.
 * **Estilo Arquitectónico:** Monolito Modular con interfaz **SPA (Single Page Application)** desacoplada por componentes, vistas y capa de datos.
 * **Stack Tecnológico:** React 18, Vite 5, JavaScript (ES6+), CSS3.
 
 ---
-
 ## 👤 Autoría y Roles del Proyecto
 *Nota: Aunque el repositorio conserva el identificador original `Equipo03_EVENTIA_Practica3`, la continuación, desarrollo y entrega actual de la Práctica 3 se realizan de forma individual.*
 
 | Integrante | Rol Principal | Responsabilidades en esta Iteración |
 | :--- | :--- | :--- |
 | **Cristian Romero Román** (`@Cristian-RR`) | Autor Único / Desarrollador Full-Stack Frontend | Configuración del entorno Vite/React, arquitectura de componentes, control de versiones en GitHub, trazabilidad con SRS v1.0, diseño UI, pruebas funcionales, despliegue y documentación integral. |
-
 ---
 
 ## 🚀 Instalación y Ejecución Local
