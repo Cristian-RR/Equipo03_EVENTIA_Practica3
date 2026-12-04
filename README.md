@@ -24,7 +24,7 @@ Prototipo funcional de alta fidelidad (Frontend SPA) desarrollado para la asigna
 *Nota: Aunque el repositorio conserva el identificador original `Equipo03_EVENTIA_Practica3`, la continuación, desarrollo y entrega actual de la Práctica 3 se realizan de forma individual.*
 
 | Integrante | Rol Principal | Responsabilidades en esta Iteración |
-| :--- | :--- | :--- |
+| :-- | :-- | :-- |
 | **Cristian Romero Román** (`@Cristian-RR`) | Autor Único / Desarrollador Full-Stack Frontend | Configuración del entorno Vite/React, arquitectura de componentes, control de versiones en GitHub, trazabilidad con SRS v1.0, diseño UI, pruebas funcionales, despliegue y documentación integral. |
 ---
 
