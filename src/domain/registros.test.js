@@ -34,6 +34,16 @@ describe('cancelarRegistro (RF-024, RN-007)', () => {
     expect(r.eventos.find((e) => e.id === 2).inscritos).toBe(180);
     expect(r.registros[2]).toBe('Finalizado');
   });
+
+  it('CP-08 frontera: id inexistente en registros devuelve ok: false sin modificar estado', () => {
+    const ev = eventos();
+    const reg = { 1: 'Próximo' };
+    const r = cancelarRegistro(ev, reg, 999);
+    expect(r.ok).toBe(false);
+    expect(r.eventos).toEqual(ev);
+    expect(r.registros).toEqual(reg);
+  });
+
 });
 
 describe('seguimiento de participación (RF-016)', () => {
@@ -46,5 +56,9 @@ describe('seguimiento de participación (RF-016)', () => {
   it('filtra por estado y "Todos" devuelve todo', () => {
     expect(filtrarRegistros(items, 'Próximo')).toHaveLength(2);
     expect(filtrarRegistros(items, 'Todos')).toHaveLength(4);
+  });
+
+  it('CP-09 frontera: lista vacía devuelve ceros en todos los estados', () => {
+    expect(contarPorEstado([])).toEqual({ Todos: 0, Próximo: 0, Cancelado: 0, Finalizado: 0 });
   });
 });
